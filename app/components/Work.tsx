@@ -9,6 +9,29 @@ const Work = () => {
       </h1>
       <div className="space-y-12">
         <WorkCard
+          jobTitle="Software Developer II"
+          date="November 2026 - Present"
+          description={["• Working on ODBC wrapper"]}
+          company="Improving"
+          languages={["C++", "Github Actions"]}
+        ></WorkCard>
+        <WorkCard
+          jobTitle="Software Engineer"
+          date="February 2026 - October 2026"
+          description={[
+            "• Developed and maintained Google BigQuery JDBC/ODBC drivers in Java and C++",
+            "• Raised unit test coverage from 70% to 90% in critical code paths by integrating JaCoCo into the Jenkins build pipeline",
+            "• Partnered with Google engineers in weekly syncs to align on driver roadmap, fixes, and release priorities",
+            "• Triaged, reproduced, and resolved 5+ customer-reported issues",
+            "• Built and tested release candidates for the JDBC driver via Jenkins, supporting 4+ driver releases",
+            "• Implemented post-quantum cryptography (PQC) support in the JDBC driver to prepare for Google's security targets",
+            "• Built a custom access token authentication workflow for the ODBC driver, enabling users to pass in access tokens directly",
+            "• Diagnosed picosecond timestamp precision failures in the JDBC driver and documented multiple solutions for Google, then transitioned the work to a teammate",
+          ]}
+          company="insightsoftware"
+          languages={["Java", "C++", "BigQuery", "Jenkins", "JDBC", "ODBC"]}
+        ></WorkCard>
+        <WorkCard
           jobTitle="Software Developer 1"
           date="January 2024 - August 2024"
           description={[
