@@ -8,9 +8,24 @@ const inter = Inter({
   variable: "--font-sans",
 });
 
+const description =
+  "Portfolio of Jason Li, a software developer based in Vancouver, Canada.";
+
 export const metadata: Metadata = {
   title: "Jason Li | Portfolio",
-  description: "My portfolio website",
+  description,
+  openGraph: {
+    title: "Jason Li | Portfolio",
+    description,
+    type: "website",
+    locale: "en_CA",
+    siteName: "Jason Li",
+  },
+  twitter: {
+    card: "summary",
+    title: "Jason Li | Portfolio",
+    description,
+  },
 };
 
 export default function RootLayout({
@@ -22,9 +37,9 @@ export default function RootLayout({
     <html
       lang="en"
       data-theme="lofi"
-      className={`${inter.variable} scroll-smooth`}
+      className={`${inter.variable} scroll-pt-16 motion-safe:scroll-smooth`}
     >
-      <body className="font-sans antialiased">
+      <body className="bg-base-100 font-sans antialiased">
         {children}
         <Analytics />
       </body>
